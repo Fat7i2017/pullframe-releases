@@ -2,9 +2,9 @@
 
 PullFrame is a polished desktop app for saving supported public media links through a clean local workflow.
 
-Current version: **PullFrame 0.3.5**
+Current version: **PullFrame 0.3.6**
 
-**PullFrame 0.3.5 is the only current release.** It includes Apple Silicon macOS and a Windows x64 beta. Older releases are outdated and retained for historical reference.
+**PullFrame 0.3.6 is the only current release.** It includes Apple Silicon macOS and a Windows x64 beta. Older releases are outdated and retained for historical reference.
 
 ## Download
 
@@ -15,24 +15,24 @@ https://github.com/Fat7i2017/pullframe-releases/releases/latest
 Current recommended release assets:
 
 ```text
-macOS (Apple Silicon):  PullFrame-0.3.5.dmg
-Windows x64 beta:       PullFrame-0.3.5-Windows.zip
+macOS (Apple Silicon):  PullFrame-0.3.6.dmg
+Windows x64 beta:       PullFrame-0.3.6-Windows.zip
 ```
 
 Direct downloads:
 
-- macOS (Apple Silicon): https://github.com/Fat7i2017/pullframe-releases/releases/download/v0.3.5/PullFrame-0.3.5.dmg
-- Windows x64 beta: https://github.com/Fat7i2017/pullframe-releases/releases/download/v0.3.5/PullFrame-0.3.5-Windows.zip
+- macOS (Apple Silicon): https://github.com/Fat7i2017/pullframe-releases/releases/download/v0.3.6/PullFrame-0.3.6.dmg
+- Windows x64 beta: https://github.com/Fat7i2017/pullframe-releases/releases/download/v0.3.6/PullFrame-0.3.6-Windows.zip
 
 ## Windows beta status
 
-The 0.3.5 Windows package targets **Windows 10/11 x64** and requires [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Python and the downloader tools are bundled. It is an unsigned beta.
+The 0.3.6 Windows package targets **Windows 10/11 x64** and requires [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Python and the downloader tools are bundled. It is an unsigned beta.
 
 Built and automatically checked on GitHub’s Windows runner. **The desktop interface and a real YouTube download have not been manually verified on Windows.**
 
 ## Install on macOS
 
-1. Download `PullFrame-0.3.5.dmg`.
+1. Download `PullFrame-0.3.6.dmg`.
 2. Open the DMG file.
 3. Drag PullFrame into Applications.
 4. Open PullFrame from Applications.
@@ -42,7 +42,7 @@ PullFrame is not Apple-notarized yet, so macOS may show a first-open security wa
 
 ## Install on Windows x64
 
-1. Download `PullFrame-0.3.5-Windows.zip`.
+1. Download `PullFrame-0.3.6-Windows.zip`.
 2. Extract the entire ZIP to a writable folder.
 3. Run `PullFrame.exe` from that folder; keep `_internal` beside it.
 
@@ -62,15 +62,15 @@ If YouTube asks you to sign in, expand **YouTube sign-in** on Analyze and choose
 
 ## Updates
 
-PullFrame checks this public releases repository for updates. The current public release is 0.3.5, including the Windows x64 beta. All older releases and Windows betas are outdated and retained only as history.
+PullFrame checks this public releases repository for updates. The current public release is 0.3.6, including the Windows x64 beta. All older releases and Windows betas are outdated and retained only as history.
 
 ## Bundled Tools
 
 PullFrame includes:
 
-- yt-dlp 2026.10.26
-- FFmpeg 9.0.2
-- FFprobe 9.0.2
+- yt-dlp 2026.12.06
+- FFmpeg 9.1
+- FFprobe 9.1
 - Deno 2.9.8 (bundled JavaScript runtime for YouTube challenges)
 
 These tools run locally on your computer.
